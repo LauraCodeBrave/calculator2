@@ -1,0 +1,104 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    border:2px solid black;
+    width:300px;
+}
+
+.section1{
+    background-color: rgb(254, 147, 165);
+    height: 50px;
+}
+.section2{
+    background-color: rgb(254, 147, 165);
+    height: 50px;
+}
+.section3{
+   background-color: rgb(255, 124, 146); 
+   height:350px;
+   display: grid;
+   grid-template-columns: repeat(4,1fr);
+   grid-template-rows: repeat(5,1fr);
+}
+
+.operator{
+  background-color: yellow; 
+  border: 2px solid yellow;
+  border-radius: 100px;
+  width: 50px;
+  height:50px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px; 
+  font-weight: bolder;
+  font-size: xx-large; 
+}
+
+.num{
+  background-color: rgb(82, 82, 82); 
+  border: 2px solid rgb(82, 82, 82);
+  border-radius: 100px;
+  width: 50px;
+  height:50px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  font-weight: bolder;
+  font-size: xx-large;  
+}
+
+.equal{
+  background-color: rgb(173, 2, 173); 
+  border: 2px solid purple;
+  border-radius: 100px;
+  width: 50px;
+  height:50px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  font-weight: bolder;
+  font-size: xx-large;  
+}
+
+#grey:hover{
+   background-color: rgb(125, 124, 124);
+}
+
+#grey:active{
+   background-color: rgb(192, 192, 192);
+}
+
+#yellow:hover{
+   background-color: rgb(253, 253, 108); 
+}
+
+#yellow:active{
+   background-color: rgb(255, 255, 141); 
+}
+
+#red:hover{
+   background-color: rgb(196, 0, 196); 
+}
+
+#red:active{
+   background-color: rgb(252, 2, 252); 
+}
+
+#display, #result{
+  font-weight: bolder;
+  font-size:50px;
+  color: white;
+}
